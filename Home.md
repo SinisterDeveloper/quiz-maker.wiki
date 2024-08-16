@@ -19,7 +19,7 @@ _Minimal login page to access the Administrator Settings Interface. The password
 
 ## Questions Tab
 
-_Controls for Addition, Modification, and Deletion of Decks and Questions are available here. Decks that have been created are listed in a paginated-manner. Arrow buttons at the top are for navigating through the list_
+_Controls for Addition, Modification, and Deletion of Decks and Questions are available here. Decks that have been created are listed in a paginated manner. Arrow buttons at the top are for navigating through the list_
 
 ### Creating a Deck
 * Click on `New Deck` (at the top right)
@@ -40,7 +40,7 @@ _Controls for Addition, Modification, and Deletion of Decks and Questions are av
 
 Click on `View Questions` and then click on the Question you want to view. You may choose to use the `Delete` button at the bottom to delete it
 
-### Sharing and Deck
+### Sharing a Deck
 
 Due to Browsers' Security Policy:
 -  If the application is hosted through a `localhost` or is served along with an SSL certificate (`https`), you can share the quiz link automatically
@@ -52,7 +52,7 @@ The shareable link allows any person to access and Play/Answer the Quiz. Players
 
 ### Deleting a Deck
 
-Caution: This action is not undoable and this will delete all **Questions and Results** associated with it
+Caution: This action is undoable, and this will delete all **Questions and Results** associated with it
 Use the `Delete Deck` button to delete your deck
 
 ## Results Tab
@@ -65,4 +65,4 @@ Clicking on `View Result` takes you to the Result Page allowing you to see the s
 
 # Conclusion
 
-if you have any questions/issues, you may email me (`thesinisterdev@gmail.com`). If you are sure that there is a bug in the website: raise an issue in the code repository with details regarding the issue
+if you have any questions/issues, you may email me (`thesinisterdev@gmail.com`). If you are sure that there is a bug on the website: raise an issue in the code repository with details regarding the issue
